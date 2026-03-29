@@ -1,6 +1,7 @@
 #include<stdio.h>
 int main()
 {
-	printf("123456789");
+	
+	printf("nsnhajdjsadj");
 	return 0;
 }
